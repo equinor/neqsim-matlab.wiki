@@ -7,3 +7,5 @@ This Wiki describes the steps needed to get familiar working with NeqSim in the 
 * [Java](https://github.com/equinor/neqsimsource)
 * [Python](https://github.com/equinor/neqsimpython)
 * [.NET (C#)](https://github.com/equinor/neqsimcapeopen)
+
+More information is available in the [NeqSim Java Wiki](https://github.com/equinor/neqsimsource/wiki).
