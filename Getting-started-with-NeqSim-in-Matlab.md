@@ -3,13 +3,23 @@
 2. Run the [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) script in Matlab
 
 3. Enter the following script to check that neqsimmatlab works correctly:
+
 `fluid1 = thermo('srk');`
+
 `fluid1 .addComponent('methane', 10.0);`
+
 `fluid1 .addComponent('propane', 1.0);`
+
 `fluid1 .addComponent('n-hexane', 1.0);`
+
 `fluid1 .addComponent('water', 1.0);`
+
 `fluid1 .createDatabase(1);`
+
 `fluid1 .setMixingRule(2);`
+
 `fluid1 .setMultiPhaseCheck(1);`
+
 `TPflash(fluid1,0);`
+
 `fluid1`
