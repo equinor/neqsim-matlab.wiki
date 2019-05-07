@@ -23,3 +23,5 @@
 `TPflash(fluid1,0);`
 
 `fluid1`
+
+4. See [more examples of Matlab calculations](https://github.com/equinor/neqsimmatlab/tree/master/example)
