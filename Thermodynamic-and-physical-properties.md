@@ -1,8 +1,10 @@
+See the example script [GasFlashProperties.m](https://github.com/equinor/neqsimmatlab/blob/master/example/GasFlashProperties.m). THe script illustrates how to set up a fluid, calculate various properties, perform flashes at constant temperature and pressure (PT-flash), flashes at constant enthalpy and pressure (PH-flash), flashes at constant entropy and pressure (PS-flash).
+
 NeqSim calculates and return thermodynamic and physical properties using the following methods:
 
 **1. Calculation of properties for a fluid.**
 
-Thermodynamic properties of a fluid is calculated when calling the fluid.init(2) method, and can then be read using the functions:
+Physical properties (viscosity, thermal conductivity)  are calculated using fluid.initPhysicalProperties(). Thermodynamic properties of a fluid is calculated when calling the fluid.init(2) method, and can then be read using the functions:
 
    ` enthalpy = fluid.getEnthalpy();
     `entropy = fluid.getEntropy();`
