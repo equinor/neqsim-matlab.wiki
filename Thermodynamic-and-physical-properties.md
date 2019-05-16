@@ -1,4 +1,4 @@
-See the example script [GasFlashProperties.m](https://github.com/equinor/neqsimmatlab/blob/master/example/GasFlashProperties.m). THe script illustrates how to set up a fluid, calculate various properties, perform flashes at constant temperature and pressure (PT-flash), flashes at constant enthalpy and pressure (PH-flash), flashes at constant entropy and pressure (PS-flash).
+See the example script [GasFlashProperties.m](https://github.com/equinor/neqsimmatlab/blob/master/example/GasFlashProperties.m). The script illustrates how to set up a fluid, calculate various properties, perform flashes at constant temperature and pressure (PT-flash), flashes at constant enthalpy and pressure (PH-flash), flashes at constant entropy and pressure (PS-flash).
 
 NeqSim calculates and return thermodynamic and physical properties using the following methods:
 
