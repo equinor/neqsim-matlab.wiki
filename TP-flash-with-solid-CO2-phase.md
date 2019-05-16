@@ -1,0 +1,1 @@
+A flash calculation including a solid CO2 phase can be seen in the [TPsolidCO2Flash.m](https://github.com/equinor/neqsimmatlab/blob/master/example/TPsolidCO2Flash.m) script.
