@@ -12,9 +12,11 @@ Changing the database is only necessary if an external database will be used. By
 `neqsim.util.database.NeqSimDataBase.setDataBaseType("Derby");`
 `neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:derby:classpath:......");`
 
-2. Run the [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) script in Matlab
+**3. Run the [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) script**
 
-3. Enter the following script to check that neqsimmatlab works correctly:
+The script sets up the path to the local neqsim matlab installation and makes the neqsim java library (NeqSim.jar) available to Matlab. I also adds needed directories (example/lib/..) to the Matlab path.
+
+**4. Enter the following script to check that neqsimmatlab works correctly:**
 
 `fluid1 = thermo('srk');`
 
