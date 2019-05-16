@@ -6,7 +6,7 @@ NeqSim calculates and return thermodynamic and physical properties using the fol
 
 Physical properties (viscosity, thermal conductivity)  are calculated using fluid.initPhysicalProperties(). Thermodynamic properties of a fluid is calculated when calling the fluid.init(2) method, and can then be read using the functions:
 
-   ` enthalpy = fluid.getEnthalpy();
+    `enthalpy = fluid.getEnthalpy();`
     `entropy = fluid.getEntropy();`
     `numberOfPhases = fluid.getNumberOfPhases();`
     `mixMolarVolume =  1.0 / fluid.getDensity("mol/m3"); `
@@ -25,7 +25,7 @@ Physical properties (viscosity, thermal conductivity)  are calculated using flui
 
 Thermodynamic properties of a phase in a fluid is calculated when calling the fluid.init(2) method, and can then be read using the functions listed below. Valid phase names are: "gas", "oil", "aqueous".
 
-`        phaseNumber = fluid.getPhaseNumberOfPhase("gas");`
+         `phaseNumber = fluid.getPhaseNumberOfPhase("gas");`
         `gasFractionc(c) = fluid.getMoleFraction(phaseNumber) * 100; `
         `gasMolarVolume(c) = 1.0 / fluid.getPhase(phaseNumber).getDensity("mol/m3");`
         `gasVolumeFraction(c) = fluid.getCorrectedVolumeFraction(phaseNumber) * 100; `
