@@ -16,26 +16,7 @@ Changing the database is only necessary if an external database will be used. By
 
 The script sets up the path to the local neqsim matlab installation and makes the neqsim java library (NeqSim.jar) available to Matlab. I also adds needed directories (example/lib/..) to the Matlab path.
 
-**4. Enter the following script to check that neqsimmatlab works correctly:**
-
-`fluid1 = thermo('srk');`
-
-`fluid1 .addComponent('methane', 10.0);`
-
-`fluid1 .addComponent('propane', 1.0);`
-
-`fluid1 .addComponent('n-hexane', 1.0);`
-
-`fluid1 .addComponent('water', 1.0);`
-
-`fluid1 .createDatabase(1);`
-
-`fluid1 .setMixingRule(2);`
-
-`fluid1 .setMultiPhaseCheck(1);`
-
-`TPflash(fluid1,0);`
-
-`fluid1`
-
+**4. Run an example script check that neqsimmatlab works correctly:**
+Run the [ex2 script](https://github.com/equinor/neqsimmatlab/blob/master/example/ex2.m) in Matlab.
+ 
 4. See [more examples of Matlab calculations](https://github.com/equinor/neqsimmatlab/tree/master/example)
