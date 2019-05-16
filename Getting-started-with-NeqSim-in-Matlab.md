@@ -17,6 +17,7 @@ Changing the database is only necessary if an external database will be used. By
 The script sets up the path to the local neqsim matlab installation and makes the neqsim java library (NeqSim.jar) available to Matlab. I also adds needed directories (example/lib/..) to the Matlab path.
 
 **4. Run an example script check that neqsimmatlab works correctly:**
-Run the [ex2 script](https://github.com/equinor/neqsimmatlab/blob/master/example/ex2.m) in Matlab.
+
+Run the [ex2.m script](https://github.com/equinor/neqsimmatlab/blob/master/example/ex2.m) in Matlab.
  
 4. See [more examples of Matlab calculations](https://github.com/equinor/neqsimmatlab/tree/master/example)
