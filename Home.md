@@ -2,7 +2,7 @@ NeqSim Matlab is part of the [NeqSim project](https://equinor.github.io/neqsimho
 
 NeqSim Matlab has been tested in Matlab 2017 with Java 1.8.0_121-b13. The java version used by Matlab can be seen using the command 
 
-`version -java
+`version -java`
 
 This Wiki describes the steps needed to get familiar working with NeqSim in the Matlab. Use the right menu to navigate in the documentation.
 
