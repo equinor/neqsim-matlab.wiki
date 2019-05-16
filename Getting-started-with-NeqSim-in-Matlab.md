@@ -19,5 +19,5 @@ The script sets up the path to the local neqsim matlab installation and makes th
 **4. Run an example script check that neqsimmatlab works correctly:**
 
 Run the [ex2.m script](https://github.com/equinor/neqsimmatlab/blob/master/example/ex2.m) in Matlab.
- 
-4. See [more examples of Matlab calculations](https://github.com/equinor/neqsimmatlab/tree/master/example)
+
+See [more examples of Matlab calculations](https://github.com/equinor/neqsimmatlab/tree/master/example)
