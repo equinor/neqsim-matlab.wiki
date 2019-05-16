@@ -1,6 +1,6 @@
 NeqSim Matlab is part of the [NeqSim project](https://equinor.github.io/neqsimhome/). NeqSim (Non-Equilibrium Simulator) is a Java library for estimation of fluid behavior and process design for oil and gas production. The fundamental theory including the object oriented structure of NeqSim is described in a PhD thesis from NTNU. The NeqSim Matlab project is a Matlab interface to NeqSim.
 
-NeqSim Matlab has been tested in Matlab 2017 with Java 1.8.0_121-b13. The java version used by Matlab can be seen using the command 
+NeqSim Matlab has been tested in Matlab 2017 with Java 1.8.0_121-b13. The java version used by Matlab can be seen by the Matlab command:
 
 `version -java`
 
