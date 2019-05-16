@@ -1,4 +1,13 @@
-1. The [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) file needs to be set up with the correct path to the installation. The pathstring variable has to be set to the base directory where neqsimmatlab is on the local disk. By default neqsimmatlab uses the embedded parameter database. 
+The following steps describes how to set up NeqSim Matlab fo first use:
+ 
+**1. Update the pathstring variable in pathNeqSim file**
+The [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) file needs to be set up with the correct path to the installation. The pathstring variable has to be set to the base directory where neqsimmatlab is on the local disk. 
+
+2. Set up the database connection (change only needed if external database will be used)
+By default neqsimmatlab uses the embedded parameter database (Derby database). If an alternative external database should be used, the connection string to the database need to be set:
+
+`neqsim.util.database.NeqSimDataBase.setDataBaseType("Derby");`
+`neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:derby:classpath:data/neqsimthermodatabase");`
 
 2. Run the [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) script in Matlab
 
