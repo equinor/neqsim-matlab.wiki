@@ -1,0 +1,1 @@
+An example of a multi phase TP-flash calculation is given in the [ex2.m](https://github.com/equinor/neqsimmatlab/blob/master/example/ex2.m) script.
