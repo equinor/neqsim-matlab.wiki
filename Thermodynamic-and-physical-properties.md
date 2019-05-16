@@ -1,6 +1,6 @@
 See the example script [GasFlashProperties.m](https://github.com/equinor/neqsimmatlab/blob/master/example/GasFlashProperties.m). The script illustrates how to set up a fluid, calculate various properties, perform flashes at constant temperature and pressure (PT-flash), flashes at constant enthalpy and pressure (PH-flash), flashes at constant entropy and pressure (PS-flash).
 
-**1. Calculation of properties for a fluid.**
+**1. Calculation of properties of a fluid.**
 
 Physical properties (viscosity, thermal conductivity)  are calculated using fluid.initPhysicalProperties(). Thermodynamic properties of a fluid are calculated calling the fluid.init(2) method, and can then be read using the functions:
 
@@ -19,7 +19,7 @@ Physical properties (viscosity, thermal conductivity)  are calculated using flui
     `mixThermalConductivity = fluid.getConductivity("W/mK");`
 
 
-**2. Calculation of properties for a given phase for a fluid.**
+**2. Calculation of properties for a given phase of a fluid.**
 
 Thermodynamic properties of a phase in a fluid are calculated when calling the fluid.init(2) method, and can then be read using the functions listed below. Valid phase names are: "gas", "oil", "aqueous".
 
