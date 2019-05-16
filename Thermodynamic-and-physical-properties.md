@@ -1,10 +1,8 @@
 See the example script [GasFlashProperties.m](https://github.com/equinor/neqsimmatlab/blob/master/example/GasFlashProperties.m). The script illustrates how to set up a fluid, calculate various properties, perform flashes at constant temperature and pressure (PT-flash), flashes at constant enthalpy and pressure (PH-flash), flashes at constant entropy and pressure (PS-flash).
 
-NeqSim calculates and return thermodynamic and physical properties using the following methods:
-
 **1. Calculation of properties for a fluid.**
 
-Physical properties (viscosity, thermal conductivity)  are calculated using fluid.initPhysicalProperties(). Thermodynamic properties of a fluid is calculated when calling the fluid.init(2) method, and can then be read using the functions:
+Physical properties (viscosity, thermal conductivity)  are calculated using fluid.initPhysicalProperties(). Thermodynamic properties of a fluid are calculated calling the fluid.init(2) method, and can then be read using the functions:
 
     `enthalpy = fluid.getEnthalpy();`
     `entropy = fluid.getEntropy();`
@@ -23,9 +21,9 @@ Physical properties (viscosity, thermal conductivity)  are calculated using flui
 
 **2. Calculation of properties for a given phase for a fluid.**
 
-Thermodynamic properties of a phase in a fluid is calculated when calling the fluid.init(2) method, and can then be read using the functions listed below. Valid phase names are: "gas", "oil", "aqueous".
+Thermodynamic properties of a phase in a fluid are calculated when calling the fluid.init(2) method, and can then be read using the functions listed below. Valid phase names are: "gas", "oil", "aqueous".
 
-         `phaseNumber = fluid.getPhaseNumberOfPhase("gas");`
+        `phaseNumber = fluid.getPhaseNumberOfPhase("gas");`
         `gasFractionc(c) = fluid.getMoleFraction(phaseNumber) * 100; `
         `gasMolarVolume(c) = 1.0 / fluid.getPhase(phaseNumber).getDensity("mol/m3");`
         `gasVolumeFraction(c) = fluid.getCorrectedVolumeFraction(phaseNumber) * 100; `
