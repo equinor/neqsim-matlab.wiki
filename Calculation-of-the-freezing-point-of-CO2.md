@@ -1,4 +1,4 @@
-The freezing point of CO2 of a fluid can be calculated using the method freezt.
+See the [frezzingCO2.m](https://github.com/equinor/neqsimmatlab/blob/master/example/freezingCO2.m) script. The freezing point of CO2 of a fluid can be calculated using the method freezt.
 
 The calculation is done in the following steps:
 
