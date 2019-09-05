@@ -1,25 +1,26 @@
 The following steps describes how to set up NeqSim Matlab fo first use:
 
-**1. Dowonload NeqSim Matlab to the local disk
-¨Download or Clone neqsim matlab from the neqsim [matlab  main page](https://github.com/equinor/neqsimmatlab).
+**1. Dowonload NeqSim Matlab to the local disk**
+
+Download or Clone neqsim matlab from the neqsim [matlab  main page](https://github.com/equinor/neqsimmatlab).
  
-**1. Update the pathstring variable in pathNeqSim.m file**
+**2. Update the pathstring variable in pathNeqSim.m file**
 
 The [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) file needs to be set up with the correct path to the installation. The pathstring variable has to be set to the base directory where neqsimmatlab is on the local disk.
 
 `pathstring = 'C:\.......\neqsimmatlab\';`
 
-**2. Set up the database connection**
+**3. Set up the database connection**
 Changing the database is only necessary if an external database will be used. By default neqsimmatlab uses the embedded parameter database (Derby database). If an external database will be used, the connection string to the database need to be modified in pathNeqSim.m:
 
 `neqsim.util.database.NeqSimDataBase.setDataBaseType("Derby");`
 `neqsim.util.database.NeqSimDataBase.setConnectionString("jdbc:derby:classpath:......");`
 
-**3. Run the [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) script**
+**4. Run the [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) script**
 
 The script sets up the path to the local neqsim matlab installation and makes the neqsim java library (NeqSim.jar) available to Matlab. I also adds needed directories (example/lib/..) to the Matlab path.
 
-**4. Run an example script check that neqsimmatlab works correctly:**
+**5. Run an example script check that neqsimmatlab works correctly:**
 
 Run the [ex2.m script](https://github.com/equinor/neqsimmatlab/blob/master/example/ex2.m) in Matlab.
 
