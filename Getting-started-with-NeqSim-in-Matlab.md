@@ -3,10 +3,12 @@ The following steps describes how to set up NeqSim Matlab for first use:
 **1. Dowonload NeqSim Matlab to the local disk**
 
 Download or Clone neqsim matlab to your local disk  from the [neqsim matlab  main page](https://github.com/equinor/neqsimmatlab).
- 
+
+Alternatively you can import it directly by right clicking in the Current Folder frame in the Matlab - select source control - and insert the url: https://github.com/equinor/neqsimmatlab.git
+
 **2. Update the pathstring variable in pathNeqSim.m file**
 
-The [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) file needs to be set up with the correct path to the installation. The pathstring variable has to be set to the base directory where neqsimmatlab is on the local disk.
+The [pathNeqSim.m](https://github.com/equinor/neqsimmatlab/blob/master/pathNeqSim.m) file needs to be set up with the correct path to the installation. The pathstring variable has to be set to the root directory where neqsimmatlab is on the local disk.
 
 `pathstring = 'C:\.......\neqsimmatlab\';`
 
