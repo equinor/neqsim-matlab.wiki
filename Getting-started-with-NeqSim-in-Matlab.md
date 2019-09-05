@@ -1,4 +1,4 @@
-The following steps describes how to set up NeqSim Matlab fo first use:
+The following steps describes how to set up NeqSim Matlab for first use:
 
 **1. Dowonload NeqSim Matlab to the local disk**
 
