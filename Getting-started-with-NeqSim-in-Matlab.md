@@ -9,7 +9,7 @@ Alternatively you can import it directly by right clicking in the Current Folder
 
 `pathstring = 'C:\.......\neqsimmatlab\';`
 
-**2. Set up the database connection**
+**2. (optional) Set up the database connection**
 Changing the database is only necessary if an external database will be used. By default neqsimmatlab uses the embedded parameter database (Derby database). If an external database will be used, the connection string to the database need to be modified in pathNeqSim.m:
 
 `neqsim.util.database.NeqSimDataBase.setDataBaseType("Derby");`
