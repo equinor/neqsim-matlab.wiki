@@ -1,6 +1,6 @@
 The following steps describes how to set up NeqSim Matlab for first use:
 
-**1. Dowonload NeqSim Matlab to the local disk**
+**1. Download NeqSim Matlab to the local disk**
 
 Download or Clone neqsim matlab to your local disk  from the [neqsim matlab  main page](https://github.com/equinor/neqsimmatlab).
 
